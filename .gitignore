@@ -1,0 +1,15 @@
+ 
+backend/trafficvision.db
+backend/evidence_store/
+frontend/node_modules/
+
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+env/
+*.log
+best.pt/
+best (1).pt/
+last.pt
